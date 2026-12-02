@@ -2,6 +2,16 @@
   "version": 1,
   "posts": [
     {
+      "postId": "a22d3e03-09b6-4c74-adcc-b6d88dffd1d0",
+      "locale": "ko",
+      "textHash": "df9f60adbbba1d85308738346213205d281c83c4525ce2aa184b975b7b284d66",
+      "fullHash": "0b6f431befd08c7ff2e2c98d9bce8ae8a72ef3b78e5dc47b9e46c447a71218bd",
+      "voice": "F1",
+      "version": "supertonic3-v1",
+      "previewPath": "content/audio/81872d70794600a147f4e479027198f6f6ed4d98ec750968b4125add19d64993.mp3",
+      "fullPath": "content/audio/afeac589ffa045b257de76508c6441451dac1f8e0fa3b295c44459f3a7692cf2.mp3"
+    },
+    {
       "postId": "aefeaa09-033d-4ca8-9663-3ff38a5eb86d",
       "locale": "ko",
       "textHash": "f0c8eb4c461ddb6738461d7f88d26bf802dafb31a383b9d7621fb78b1e54993f",
@@ -290,6 +300,16 @@
       "version": "supertonic3-v1",
       "previewPath": "content/audio/e72d144a156eb9616f610de6295f6a5fb8da5c9137fca10c5e3e59c94b767990.mp3",
       "fullPath": "content/audio/ad329b8379b187b3b8324a2e06a604e3ba940ca1c8aabb3703a1832871d0388a.mp3"
+    },
+    {
+      "postId": "a22d3e03-09b6-4c74-adcc-b6d88dffd1d0",
+      "locale": "en",
+      "textHash": "750f2b8dc5f07b575c6b4a4bad6d106583930d1d2288b3fa6c1175a752f5e7cd",
+      "fullHash": "f0460989d97845c8ad70b181d173d6620c86fee87d7de984cedaa755e4934907",
+      "voice": "F1",
+      "version": "supertonic3-v1",
+      "previewPath": "content/audio/5031cff6ac9741980c6c484f8123c68a3d02e011ea52166c5dc50e3b382b8596.mp3",
+      "fullPath": "content/audio/4c1f383cf959357587f687f197553f6d6335cb87eb3203280384c105b400d822.mp3"
     },
     {
       "postId": "aefeaa09-033d-4ca8-9663-3ff38a5eb86d",
