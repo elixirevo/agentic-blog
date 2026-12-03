@@ -61,6 +61,15 @@
         "ko": "FOMC"
       },
       "aliases": []
+    },
+    {
+      "id": "tag-024a686f7889e6771cce743d",
+      "source": "양자컴퓨팅",
+      "labels": {
+        "en": "Quantum Computing",
+        "ko": "양자컴퓨팅"
+      },
+      "aliases": []
     }
   ]
 }
