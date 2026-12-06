@@ -70,6 +70,15 @@
         "ko": "양자컴퓨팅"
       },
       "aliases": []
+    },
+    {
+      "id": "tag-18bfcf2a8dce5e17846d89d1",
+      "source": "양자 컴퓨팅",
+      "labels": {
+        "en": "Quantum Computing",
+        "ko": "양자 컴퓨팅"
+      },
+      "aliases": []
     }
   ]
 }
